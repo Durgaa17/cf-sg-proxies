@@ -1,16 +1,15 @@
 // Proxy Data - Auto-generated
-// Updated: Tue Dec  8 18:09:56 UTC 2026
+// Updated: Wed Dec  9 03:40:02 UTC 2026
 
 const proxyData = {
-    lastUpdated: "2026-12-08T18:09:56+00:00",
+    lastUpdated: "2026-12-09T03:40:02+00:00",
     statistics: {
         totalProxies: 12,
-        workingProxies: 0
-0,
-        successRate: ,
-        lastValidation: "2026-12-08T18:09:56+00:00"
+        workingProxies: 10,
+        successRate: 83,
+        lastValidation: "2026-12-09T03:40:02+00:00"
     },
-    sampleProxies: [],
+    sampleProxies: ["47.74.254.191:8900","146.235.18.248:45137","138.2.74.219:28616","129.150.36.188:53435","143.42.66.91:443","],
     countries: ["SG", "MY"]
 };
 
