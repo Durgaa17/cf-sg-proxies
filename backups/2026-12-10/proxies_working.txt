@@ -1,0 +1,11 @@
+# 🟢 WORKING Proxies (API Validated)
+# API: cf-workers-checkproxyip.pages.dev
+# Validated: Thu Dec 10 07:21:34 UTC 2026
+
+
+# 📊 Statistics
+# Total Tested: 12
+# Working: 0
+# Dead: 12
+# Success Rate: 0%
+# Validated: Thu Dec 10 07:21:37 UTC 2026
