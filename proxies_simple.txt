@@ -1,5 +1,5 @@
 # Simple Proxy List for API Validation
-# Updated: Fri Dec 11 17:41:18 UTC 2026
+# Updated: Sat Dec 12 09:11:01 UTC 2026
 
 47.74.254.191:8900
 146.235.18.248:45137
