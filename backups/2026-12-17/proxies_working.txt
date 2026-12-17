@@ -1,0 +1,21 @@
+# 🟢 WORKING Proxies (API Validated)
+# API: cf-workers-checkproxyip.pages.dev
+# Validated: Wed Dec 16 22:02:36 UTC 2026
+
+47.74.254.191:8900 | 1297ms
+146.235.18.248:45137 | 449ms
+138.2.74.219:28616 | 1402ms
+129.150.36.188:53435 | 1704ms
+143.42.66.91:443 | 842ms
+164.52.2.100:443 | 892ms
+164.52.2.98:443 | 982ms
+164.52.2.99:443 | 785ms
+43.156.181.203:443 | 863ms
+43.156.116.194:443 | 904ms
+
+# 📊 Statistics
+# Total Tested: 12
+# Working: 10
+# Dead: 2
+# Success Rate: 83%
+# Validated: Wed Dec 16 22:03:08 UTC 2026
