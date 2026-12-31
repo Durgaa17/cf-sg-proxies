@@ -1,6 +1,7 @@
 # Simple Working Proxies
-# Validated: Wed Dec 30 20:33:21 UTC 2026
+# Validated: Thu Dec 31 11:56:47 UTC 2026
 
+47.74.254.191:8900
 146.235.18.248:45137
 138.2.74.219:28616
 129.150.36.188:53435
