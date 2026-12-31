@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-31T09:51:22+00:00",
+  "last_updated": "2026-12-31T18:11:28+00:00",
   "total_proxies": 12,
-  "working_proxies": 9,
-  "success_rate": 75,
-  "failed_proxies": 3,
+  "working_proxies": 10,
+  "success_rate": 83,
+  "failed_proxies": 2,
   "countries": ["SG", "MY"],
   "update_frequency": "2 hours"
 }
